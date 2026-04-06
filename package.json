@@ -1,0 +1,17 @@
+{
+  "name": "week-2-frontend-internship-task",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "dev": "npm --prefix book-vault run dev",
+    "build": "npm --prefix book-vault run build",
+    "lint": "npm --prefix book-vault run lint",
+    "preview": "npm --prefix book-vault run preview",
+    "start": "npm run dev"
+  },
+  "dependencies": {
+    "chart.js": "^4.5.1",
+    "react-chartjs-2": "^5.3.1",
+    "react-router-dom": "^7.14.0"
+  }
+}
